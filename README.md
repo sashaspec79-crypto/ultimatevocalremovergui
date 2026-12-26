@@ -1,5 +1,11 @@
 # Ultimate Vocal Remover 6
 
+> **Русификатор UVR 6.0.3 / Russian language pack** (неофициальный, SEVER79 / 27KHVSTUDIO)
+>
+> [Скачать перевод и инструкция по установке на русском](INSTALL-RUSSIAN.md#русский) · [Download and installation guide in English](INSTALL-RUSSIAN.md#english)
+>
+> Для установки достаточно файла `uvr6_ru.ts` и штатного меню UVR. / Install the `.ts` file using UVR's built-in language installer. [Upstream pull request #2515](https://github.com/Anjok07/ultimatevocalremovergui/pull/2515).
+
 ![UVR6](docs/images/UVR6_screenshot.png)
 
 [![Release](https://img.shields.io/github/release/anjok07/ultimatevocalremovergui.svg)](https://github.com/anjok07/ultimatevocalremovergui/releases/latest)
